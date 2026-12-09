@@ -20,7 +20,7 @@ Tenho interesse em programação desktop, embarcados,  manipulação de memória
 <p align="left">
 
   <!-- Linguagens -->
-<img width="100" height="100" alt="Firefly_RemoveBackground" src="https://github.com/user-attachments/assets/76696462-0ee2-40c3-926b-078b86bcde8f" />
+  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" height="100" alt="Rust Logo"/>
 
   <!-- Ferramentas -->
 
