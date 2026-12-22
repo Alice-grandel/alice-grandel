@@ -1,51 +1,55 @@
-## Oii, meu nome é Alice e sejam muito bem-vindos(as) ⚡️🖤 <img src="https://img.shields.io/badge/Trans%20Pride-%F0%9F%8C%88-bluepinkwhite?style=flat-square" />
+<div align="center">
 
-👩🏻‍💻 Linguagens: Rust </br>
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCEFA,50:F5A9B8,100:FFFFFF&height=160&section=header&text=Alice%20Grandel&fontSize=42&fontColor=111827&fontAlignY=38&desc=C%2B%2B%20%E2%80%A2%20Kotlin%20%E2%80%A2%20Programa%C3%A7%C3%A3o%20Ass%C3%ADncrona%20%E2%80%A2%20Redes%20%E2%80%A2%20Alto%20Desempenho&descAlignY=62&descSize=16" width="100%" alt="Banner Alice Grandel" />
 
-🧠 Estudando: Estruturas de dados • Arquitetura de computadores • Manipulação de memória
+  <br/>
+
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
+
+</div>
+
+## Oii, meu nome é Alice e sejam muito bem-vindos(as) ⚡️🖤
+
+👩🏻‍💻 **Linguagens:** C++ | Kotlin  
+🧠 **Estudando:** Estruturas de dados • Arquitetura de computadores • Manipulação de memória
 
 ---
 
 ### 🌱 Sobre mim
-Me chamo Alice Grandel. Desenvolvo aplicações em rust,
 
-Tenho interesse em programação desktop, embarcados,  manipulação de memória e aplicações de alto desempenho. Estou sempre criando projetos para aprimorar minhas habilidades e aprender novas tecnologias. 
+Me chamo **Alice Grandel**. Desenvolvo aplicações back-end com **Kotlin** (Spring Boot) e **C++** assíncrono para aplicações de alta performance. Estou sempre criando projetos para aprimorar minhas habilidades e aprender novas tecnologias.
 
-🏳️‍⚧️ Como mulher trans, quero abrir caminhos e mostrar que a tecnologia tem espaço para todas nós, inspirando outras pessoas a acreditarem no próprio potencial..
+🏳️‍⚧️ Como mulher trans, quero abrir caminhos e mostrar que a tecnologia tem espaço para todas nós, inspirando outras pessoas a acreditarem no próprio potencial.
 
 ---
 
 ### 🧰 Tecnologias e Ferramentas
 
+#### Linguagens & Frameworks
 <p align="left">
-
-  <!-- Linguagens -->
-  <img src="https://upload.wikimedia.org/wikipedia/commons/d/d5/Rust_programming_language_black_logo.svg" height="100" alt="Rust Logo"/>
-
-  <!-- Ferramentas -->
-
-
-  
-  <img src="https://github.com/user-attachments/assets/cb46981e-173d-4f7a-9925-acb9cec58689" width="70" alt="Ferramenta 1" />
-  <img src="https://github.com/user-attachments/assets/4d5f2426-0de0-4f31-8b61-d43e23ff4aa2" width="80" alt="Ferramenta 2" />
-
-  <!-- Dev Icons -->
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg" width="50" alt="Git" title="Git"/>
-  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/linux/linux-original.svg" width="50" alt="Linux" title="Linux"/>
-
-  <!-- Outros -->
-  <img src="https://github.com/user-attachments/assets/e2b2cd18-af71-448c-aeef-ec48983bd996" width="60" alt="Extra" />
-  <img src="https://www.vectorlogo.zone/logos/docker/docker-icon.svg" width="60" alt="Docker" title="Docker"/>
-  <img src="https://upload.wikimedia.org/wikipedia/commons/4/4b/Bash_Logo_Colored.svg" width="50" alt="Bash" title="Bash"/>
-
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
+  <img src="https://img.shields.io/badge/Boost.Asio-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Boost.Asio" />
+  <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
+  <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" />
+  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=postgresql&logoColor=white" alt="SQL" />
+  <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" />
 </p>
----
 
+#### Ferramentas, Infra & Sistemas
+<p align="left">
+  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
+  <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
+</p>
 
-### 📬 Contato
-
-📧 Email: [alicegrandelhsp@gmail.com](mailto:alicegrandelhsp@gmail.com)
-
-Se quiser trocar ideia ou colaborar em algo, é só chamar! 💜
+<!-- Caso queira reaproveitar suas imagens antigas do GitHub attachments, elas ficam guardadas aqui:
+<img width="512" height="137" src="https://github.com/user-attachments/assets/097cb53e-4ba4-4ffb-a54a-8e8703e77c5b" />
+<img src="https://github.com/user-attachments/assets/cb46981e-173d-4f7a-9925-acb9cec58689" width="70" />
+<img src="https://github.com/user-attachments/assets/4d5f2426-0de0-4f31-8b61-d43e23ff4aa2" width="80" />
+<img src="https://github.com/user-attachments/assets/e2b2cd18-af71-448c-aeef-ec48983bd996" width="60" />
+-->
 
 ---
