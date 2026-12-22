@@ -5,7 +5,6 @@
 
   <br/>
 
-  <img src="https://img.shields.io/badge/Trans%20Pride-5BCEFA?style=for-the-badge&labelColor=F5A9B8&color=FFFFFF&logoColor=111827" alt="Trans Pride" />
   <img src="https://img.shields.io/badge/C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="C++" />
   <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" />
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
