@@ -48,18 +48,4 @@ Me chamo **Alice Grandel**. Desenvolvo aplicações back-end com **Kotlin** (Spr
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
 </p>
 
-<!-- Caso queira reaproveitar suas imagens antigas do GitHub attachments, elas ficam guardadas aqui:
-<img width="512" height="137" src="https://github.com/user-attachments/assets/097cb53e-4ba4-4ffb-a54a-8e8703e77c5b" />
-<img src="https://github.com/user-attachments/assets/cb46981e-173d-4f7a-9925-acb9cec58689" width="70" />
-<img src="https://github.com/user-attachments/assets/4d5f2426-0de0-4f31-8b61-d43e23ff4aa2" width="80" />
-<img src="https://github.com/user-attachments/assets/e2b2cd18-af71-448c-aeef-ec48983bd996" width="60" />
--->
 
----
-
-### 📊 Atividade no GitHub
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=SEU_USUARIO&show_icons=true&theme=radical&hide_border=true" height="165" alt="GitHub Stats" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=SEU_USUARIO&layout=compact&theme=radical&hide_border=true" height="165" alt="Top Languages" />
-</div>
