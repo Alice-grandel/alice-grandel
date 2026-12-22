@@ -1,3 +1,4 @@
+
 <div align="center">
 
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:5BCEFA,50:F5A9B8,100:FFFFFF&height=160&section=header&text=Alice%20Grandel&fontSize=42&fontColor=111827&fontAlignY=38&desc=C%2B%2B%20%E2%80%A2%20Kotlin%20%E2%80%A2%20Banco%20de%20Dados%20%E2%80%A2%20Redes%20%E2%80%A2%20Alto%20Desempenho&descAlignY=62&descSize=16" width="100%" alt="Banner Alice Grandel" />
@@ -46,6 +47,6 @@ Me chamo **Alice Grandel**. Desenvolvo aplicações back-end com **Kotlin** (Spr
   <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=111827" alt="Linux" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
   <img src="https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnubash&logoColor=white" alt="Bash" />
-</p>
-
-
+  <img src="https://img.shields.io/badge/ARM-0091BD?style=for-the-badge&logo=arm&logoColor=white" alt="ARM" />
+  <img src="https://img.shields.io/badge/RISC--V-283272?style=for-the-badge&logo=riscv&logoColor=white" alt="RISC-V" />
+  <img src="https://img.shields.io/badge/FreeRTOS-2D3748?style=for-the-badge&logo=freertos&logoColor=white" alt="Free
